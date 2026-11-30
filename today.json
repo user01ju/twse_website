@@ -1,116 +1,116 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27 19:03:38",
-  "complete": true,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 23:03:15",
+  "complete": false,
   "taiex": {
-    "close": 39308.08,
-    "change_pts": 156.27,
-    "change_pct": 0.4,
-    "trading_amount_yi": 6946.60790531,
-    "transaction_count": 3317924,
-    "avg20_amount_yi": 9634.049631929,
-    "avg20_txn": 5489086.65
+    "close": 41119.55,
+    "change_pts": 1811.47,
+    "change_pct": 4.61,
+    "trading_amount_yi": 10444.32522234,
+    "transaction_count": 3809206,
+    "avg20_amount_yi": 9756.4221390905,
+    "avg20_txn": 5474334.85
   },
   "breadth": {
     "twse": {
-      "up": 581,
-      "down": 679,
-      "flat": 124,
-      "limit_up": 20,
-      "limit_down": 5,
-      "total": 1384,
-      "up_pct": 42.0,
-      "down_pct": 49.1,
-      "flat_pct": 9.0,
-      "limit_up_pct": 1.4,
-      "limit_down_pct": 0.4
+      "up": 1029,
+      "down": 273,
+      "flat": 79,
+      "limit_up": 84,
+      "limit_down": 1,
+      "total": 1381,
+      "up_pct": 74.5,
+      "down_pct": 19.8,
+      "flat_pct": 5.7,
+      "limit_up_pct": 6.1,
+      "limit_down_pct": 0.1
     },
     "tpex": {
-      "up": 262,
-      "down": 524,
-      "flat": 76,
-      "limit_up": 15,
-      "limit_down": 4,
+      "up": 693,
+      "down": 138,
+      "flat": 45,
+      "limit_up": 85,
+      "limit_down": 0,
       "total": 899,
-      "up_pct": 29.1,
-      "down_pct": 58.3,
-      "flat_pct": 8.5,
-      "limit_up_pct": 1.7,
-      "limit_down_pct": 0.4
+      "up_pct": 77.1,
+      "down_pct": 15.4,
+      "flat_pct": 5.0,
+      "limit_up_pct": 9.5,
+      "limit_down_pct": 0.0
     }
   },
   "top_gainers": [
     {
-      "code": "2460",
-      "name": "建通",
-      "close": 25.3,
-      "change_pct": 10.0,
-      "market": "上市"
-    },
-    {
-      "code": "8289",
-      "name": "泰藝",
-      "close": 37.4,
-      "change_pct": 10.0,
-      "market": "上櫃"
-    },
-    {
-      "code": "3138",
-      "name": "耀登",
-      "close": 79.3,
-      "change_pct": 9.98613037447989,
-      "market": "上市"
-    },
-    {
       "code": "2413",
       "name": "環科",
-      "close": 54.0,
-      "change_pct": 9.979633401221996,
+      "close": 59.4,
+      "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "6517",
-      "name": "保勝光學",
-      "close": 51.8,
-      "change_pct": 9.978768577494694,
-      "market": "上櫃"
+      "code": "2464",
+      "name": "盟立",
+      "close": 148.5,
+      "change_pct": 10.0,
+      "market": "上市"
+    },
+    {
+      "code": "2465",
+      "name": "麗臺",
+      "close": 121.0,
+      "change_pct": 10.0,
+      "market": "上市"
+    },
+    {
+      "code": "3149",
+      "name": "正達",
+      "close": 59.4,
+      "change_pct": 10.0,
+      "market": "上市"
+    },
+    {
+      "code": "6834",
+      "name": "天二科技",
+      "close": 88.0,
+      "change_pct": 10.0,
+      "market": "上市"
     }
   ],
   "top_losers": [
     {
+      "code": "7827",
+      "name": "漢康-KY創",
+      "close": 60.6,
+      "change_pct": -9.955423476968797,
+      "market": "上市"
+    },
+    {
       "code": "1538",
       "name": "正峰",
-      "close": 6.39,
-      "change_pct": -10.0,
+      "close": 5.81,
+      "change_pct": -9.076682316118935,
       "market": "上市"
     },
     {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "close": 32.4,
-      "change_pct": -10.0,
+      "code": "9928",
+      "name": "中視",
+      "close": 14.25,
+      "change_pct": -8.945686900958465,
       "market": "上市"
     },
     {
-      "code": "6140",
-      "name": "訊達",
-      "close": 30.15,
-      "change_pct": -10.0,
-      "market": "上櫃"
+      "code": "2314",
+      "name": "台揚",
+      "close": 1.78,
+      "change_pct": -6.806282722513089,
+      "market": "上市"
     },
     {
-      "code": "3664",
-      "name": "安瑞-KY",
-      "close": 7.07,
-      "change_pct": -9.936305732484076,
-      "market": "上櫃"
-    },
-    {
-      "code": "8089",
-      "name": "康全電訊",
-      "close": 28.1,
-      "change_pct": -9.935897435897436,
-      "market": "上櫃"
+      "code": "3018",
+      "name": "隆銘綠能",
+      "close": 7.56,
+      "change_pct": -6.086956521739132,
+      "market": "上市"
     }
   ]
 }
