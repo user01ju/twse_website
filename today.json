@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01 19:04:57",
-  "complete": false,
+  "generated_at": "2026-12-01 20:03:35",
+  "complete": true,
   "taiex": {
     "close": 41540.04,
     "change_pts": 420.49,
@@ -78,6 +78,20 @@
   ],
   "top_losers": [
     {
+      "code": "8291",
+      "name": "尚茂",
+      "close": 50.9,
+      "change_pct": -9.91150442477876,
+      "market": "上櫃"
+    },
+    {
+      "code": "3625",
+      "name": "西勝",
+      "close": 10.9,
+      "change_pct": -9.166666666666668,
+      "market": "上櫃"
+    },
+    {
       "code": "2314",
       "name": "台揚",
       "close": 1.62,
@@ -96,20 +110,6 @@
       "name": "華南金",
       "close": 42.05,
       "change_pct": -7.174392935982341,
-      "market": "上市"
-    },
-    {
-      "code": "5546",
-      "name": "永固-KY",
-      "close": 12.35,
-      "change_pct": -6.4393939393939394,
-      "market": "上市"
-    },
-    {
-      "code": "2207",
-      "name": "和泰車",
-      "close": 528.0,
-      "change_pct": -6.049822064056939,
       "market": "上市"
     }
   ]
