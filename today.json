@@ -1,115 +1,115 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30 23:03:15",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 19:04:57",
   "complete": false,
   "taiex": {
-    "close": 41119.55,
-    "change_pts": 1811.47,
-    "change_pct": 4.61,
-    "trading_amount_yi": 10444.32522234,
-    "transaction_count": 3809206,
-    "avg20_amount_yi": 9756.4221390905,
-    "avg20_txn": 5474334.85
+    "close": 41540.04,
+    "change_pts": 420.49,
+    "change_pct": 1.02,
+    "trading_amount_yi": 10428.3312243,
+    "transaction_count": 4524685,
+    "avg20_amount_yi": 9776.8208698105,
+    "avg20_txn": 5316424.95
   },
   "breadth": {
     "twse": {
-      "up": 1029,
-      "down": 273,
-      "flat": 79,
-      "limit_up": 84,
-      "limit_down": 1,
-      "total": 1381,
-      "up_pct": 74.5,
-      "down_pct": 19.8,
-      "flat_pct": 5.7,
-      "limit_up_pct": 6.1,
-      "limit_down_pct": 0.1
+      "up": 870,
+      "down": 401,
+      "flat": 113,
+      "limit_up": 50,
+      "limit_down": 0,
+      "total": 1384,
+      "up_pct": 62.9,
+      "down_pct": 29.0,
+      "flat_pct": 8.2,
+      "limit_up_pct": 3.6,
+      "limit_down_pct": 0.0
     },
     "tpex": {
-      "up": 693,
-      "down": 138,
-      "flat": 45,
-      "limit_up": 85,
-      "limit_down": 0,
-      "total": 899,
-      "up_pct": 77.1,
-      "down_pct": 15.4,
-      "flat_pct": 5.0,
-      "limit_up_pct": 9.5,
-      "limit_down_pct": 0.0
+      "up": 634,
+      "down": 182,
+      "flat": 63,
+      "limit_up": 64,
+      "limit_down": 1,
+      "total": 900,
+      "up_pct": 70.4,
+      "down_pct": 20.2,
+      "flat_pct": 7.0,
+      "limit_up_pct": 7.1,
+      "limit_down_pct": 0.1
     }
   },
   "top_gainers": [
     {
-      "code": "2413",
-      "name": "環科",
-      "close": 59.4,
-      "change_pct": 10.0,
-      "market": "上市"
-    },
-    {
-      "code": "2464",
-      "name": "盟立",
+      "code": "1623",
+      "name": "大東電",
       "close": 148.5,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "2465",
-      "name": "麗臺",
-      "close": 121.0,
+      "code": "1802",
+      "name": "台玻",
+      "close": 68.2,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "3149",
-      "name": "正達",
-      "close": 59.4,
+      "code": "2367",
+      "name": "燿華",
+      "close": 41.25,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "6834",
-      "name": "天二科技",
-      "close": 88.0,
+      "code": "3037",
+      "name": "欣興",
+      "close": 781.0,
+      "change_pct": 10.0,
+      "market": "上市"
+    },
+    {
+      "code": "6282",
+      "name": "康舒",
+      "close": 34.65,
       "change_pct": 10.0,
       "market": "上市"
     }
   ],
   "top_losers": [
     {
-      "code": "7827",
-      "name": "漢康-KY創",
-      "close": 60.6,
-      "change_pct": -9.955423476968797,
-      "market": "上市"
-    },
-    {
-      "code": "1538",
-      "name": "正峰",
-      "close": 5.81,
-      "change_pct": -9.076682316118935,
-      "market": "上市"
-    },
-    {
-      "code": "9928",
-      "name": "中視",
-      "close": 14.25,
-      "change_pct": -8.945686900958465,
-      "market": "上市"
-    },
-    {
       "code": "2314",
       "name": "台揚",
-      "close": 1.78,
-      "change_pct": -6.806282722513089,
+      "close": 1.62,
+      "change_pct": -8.98876404494382,
       "market": "上市"
     },
     {
-      "code": "3018",
-      "name": "隆銘綠能",
-      "close": 7.56,
-      "change_pct": -6.086956521739132,
+      "code": "1213",
+      "name": "大飲",
+      "close": 6.8,
+      "change_pct": -8.355795148247978,
+      "market": "上市"
+    },
+    {
+      "code": "2880",
+      "name": "華南金",
+      "close": 42.05,
+      "change_pct": -7.174392935982341,
+      "market": "上市"
+    },
+    {
+      "code": "5546",
+      "name": "永固-KY",
+      "close": 12.35,
+      "change_pct": -6.4393939393939394,
+      "market": "上市"
+    },
+    {
+      "code": "2207",
+      "name": "和泰車",
+      "close": 528.0,
+      "change_pct": -6.049822064056939,
       "market": "上市"
     }
   ]
