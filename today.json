@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01 20:03:35",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02 19:02:52",
   "complete": true,
   "taiex": {
-    "close": 41540.04,
-    "change_pts": 420.49,
-    "change_pct": 1.02,
-    "trading_amount_yi": 10428.3312243,
-    "transaction_count": 4524685,
-    "avg20_amount_yi": 9776.8208698105,
-    "avg20_txn": 5316424.95
+    "close": 41252.01,
+    "change_pts": -288.03,
+    "change_pct": -0.69,
+    "trading_amount_yi": 10224.52984539,
+    "transaction_count": 4783403,
+    "avg20_amount_yi": 9699.582140653001,
+    "avg20_txn": 5200665.25
   },
   "breadth": {
     "twse": {
-      "up": 870,
-      "down": 401,
-      "flat": 113,
-      "limit_up": 50,
+      "up": 316,
+      "down": 982,
+      "flat": 82,
+      "limit_up": 15,
       "limit_down": 0,
-      "total": 1384,
-      "up_pct": 62.9,
-      "down_pct": 29.0,
-      "flat_pct": 8.2,
-      "limit_up_pct": 3.6,
+      "total": 1380,
+      "up_pct": 22.9,
+      "down_pct": 71.2,
+      "flat_pct": 5.9,
+      "limit_up_pct": 1.1,
       "limit_down_pct": 0.0
     },
     "tpex": {
-      "up": 634,
-      "down": 182,
-      "flat": 63,
-      "limit_up": 64,
-      "limit_down": 1,
+      "up": 202,
+      "down": 609,
+      "flat": 61,
+      "limit_up": 18,
+      "limit_down": 2,
       "total": 900,
-      "up_pct": 70.4,
-      "down_pct": 20.2,
-      "flat_pct": 7.0,
-      "limit_up_pct": 7.1,
-      "limit_down_pct": 0.1
+      "up_pct": 22.4,
+      "down_pct": 67.7,
+      "flat_pct": 6.8,
+      "limit_up_pct": 2.0,
+      "limit_down_pct": 0.2
     }
   },
   "top_gainers": [
     {
-      "code": "1623",
-      "name": "大東電",
-      "close": 148.5,
+      "code": "1570",
+      "name": "力肯",
+      "close": 26.95,
       "change_pct": 10.0,
-      "market": "上市"
+      "market": "上櫃"
     },
     {
-      "code": "1802",
-      "name": "台玻",
-      "close": 68.2,
+      "code": "4533",
+      "name": "協易機",
+      "close": 33.55,
       "change_pct": 10.0,
-      "market": "上市"
+      "market": "上櫃"
     },
     {
-      "code": "2367",
-      "name": "燿華",
-      "close": 41.25,
+      "code": "6114",
+      "name": "久威",
+      "close": 19.8,
       "change_pct": 10.0,
-      "market": "上市"
+      "market": "上櫃"
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "close": 781.0,
+      "code": "6609",
+      "name": "瀧澤科",
+      "close": 46.2,
       "change_pct": 10.0,
-      "market": "上市"
+      "market": "上櫃"
     },
     {
-      "code": "6282",
-      "name": "康舒",
-      "close": 34.65,
-      "change_pct": 10.0,
-      "market": "上市"
+      "code": "3259",
+      "name": "鑫創",
+      "close": 6.5,
+      "change_pct": 9.983079526226733,
+      "market": "上櫃"
     }
   ],
   "top_losers": [
     {
+      "code": "4174",
+      "name": "浩鼎",
+      "close": 64.8,
+      "change_pct": -10.0,
+      "market": "上櫃"
+    },
+    {
       "code": "8291",
       "name": "尚茂",
-      "close": 50.9,
-      "change_pct": -9.91150442477876,
+      "close": 45.85,
+      "change_pct": -9.921414538310412,
       "market": "上櫃"
     },
     {
-      "code": "3625",
-      "name": "西勝",
-      "close": 10.9,
-      "change_pct": -9.166666666666668,
+      "code": "2239",
+      "name": "英利-KY",
+      "close": 13.6,
+      "change_pct": -9.634551495016613,
+      "market": "上市"
+    },
+    {
+      "code": "3444",
+      "name": "利機",
+      "close": 62.0,
+      "change_pct": -9.620991253644315,
       "market": "上櫃"
     },
     {
-      "code": "2314",
-      "name": "台揚",
-      "close": 1.62,
-      "change_pct": -8.98876404494382,
-      "market": "上市"
-    },
-    {
-      "code": "1213",
-      "name": "大飲",
-      "close": 6.8,
-      "change_pct": -8.355795148247978,
-      "market": "上市"
-    },
-    {
-      "code": "2880",
-      "name": "華南金",
-      "close": 42.05,
-      "change_pct": -7.174392935982341,
+      "code": "7822",
+      "name": "倍利科",
+      "close": 540.0,
+      "change_pct": -9.395973154362416,
       "market": "上市"
     }
   ]
