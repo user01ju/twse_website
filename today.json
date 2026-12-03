@@ -1,116 +1,116 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02 19:02:52",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 19:02:17",
   "complete": true,
   "taiex": {
-    "close": 41252.01,
-    "change_pts": -288.03,
-    "change_pct": -0.69,
-    "trading_amount_yi": 10224.52984539,
-    "transaction_count": 4783403,
-    "avg20_amount_yi": 9699.582140653001,
-    "avg20_txn": 5200665.25
+    "close": 42043.09,
+    "change_pts": 791.08,
+    "change_pct": 1.92,
+    "trading_amount_yi": 7834.12230305,
+    "transaction_count": 3662339,
+    "avg20_amount_yi": 9597.738814229,
+    "avg20_txn": 5036186.65
   },
   "breadth": {
     "twse": {
-      "up": 316,
-      "down": 982,
-      "flat": 82,
-      "limit_up": 15,
-      "limit_down": 0,
-      "total": 1380,
-      "up_pct": 22.9,
-      "down_pct": 71.2,
-      "flat_pct": 5.9,
-      "limit_up_pct": 1.1,
-      "limit_down_pct": 0.0
+      "up": 1126,
+      "down": 166,
+      "flat": 90,
+      "limit_up": 47,
+      "limit_down": 1,
+      "total": 1382,
+      "up_pct": 81.5,
+      "down_pct": 12.0,
+      "flat_pct": 6.5,
+      "limit_up_pct": 3.4,
+      "limit_down_pct": 0.1
     },
     "tpex": {
-      "up": 202,
-      "down": 609,
-      "flat": 61,
-      "limit_up": 18,
+      "up": 704,
+      "down": 132,
+      "flat": 35,
+      "limit_up": 54,
       "limit_down": 2,
       "total": 900,
-      "up_pct": 22.4,
-      "down_pct": 67.7,
-      "flat_pct": 6.8,
-      "limit_up_pct": 2.0,
+      "up_pct": 78.2,
+      "down_pct": 14.7,
+      "flat_pct": 3.9,
+      "limit_up_pct": 6.0,
       "limit_down_pct": 0.2
     }
   },
   "top_gainers": [
     {
-      "code": "1570",
-      "name": "力肯",
-      "close": 26.95,
+      "code": "1623",
+      "name": "大東電",
+      "close": 165.0,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     },
     {
-      "code": "4533",
-      "name": "協易機",
-      "close": 33.55,
+      "code": "7740",
+      "name": "熙特爾-創",
+      "close": 69.3,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     },
     {
-      "code": "6114",
-      "name": "久威",
-      "close": 19.8,
+      "code": "8021",
+      "name": "尖點",
+      "close": 324.5,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     },
     {
-      "code": "6609",
-      "name": "瀧澤科",
-      "close": 46.2,
+      "code": "8466",
+      "name": "美吉吉-KY",
+      "close": 17.6,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     },
     {
-      "code": "3259",
-      "name": "鑫創",
-      "close": 6.5,
-      "change_pct": 9.983079526226733,
+      "code": "3265",
+      "name": "台星科",
+      "close": 143.0,
+      "change_pct": 10.0,
       "market": "上櫃"
     }
   ],
   "top_losers": [
     {
-      "code": "4174",
-      "name": "浩鼎",
-      "close": 64.8,
-      "change_pct": -10.0,
+      "code": "7584",
+      "name": "樂意",
+      "close": 43.75,
+      "change_pct": -9.979423868312756,
+      "market": "上櫃"
+    },
+    {
+      "code": "3672",
+      "name": "康聯訊",
+      "close": 7.48,
+      "change_pct": -9.879518072289155,
+      "market": "上櫃"
+    },
+    {
+      "code": "6908",
+      "name": "宏碁遊戲-創",
+      "close": 30.15,
+      "change_pct": -9.865470852017937,
+      "market": "上市"
+    },
+    {
+      "code": "6236",
+      "name": "中湛",
+      "close": 12.55,
+      "change_pct": -9.712230215827338,
       "market": "上櫃"
     },
     {
       "code": "8291",
       "name": "尚茂",
-      "close": 45.85,
-      "change_pct": -9.921414538310412,
+      "close": 42.2,
+      "change_pct": -7.960741548527809,
       "market": "上櫃"
-    },
-    {
-      "code": "2239",
-      "name": "英利-KY",
-      "close": 13.6,
-      "change_pct": -9.634551495016613,
-      "market": "上市"
-    },
-    {
-      "code": "3444",
-      "name": "利機",
-      "close": 62.0,
-      "change_pct": -9.620991253644315,
-      "market": "上櫃"
-    },
-    {
-      "code": "7822",
-      "name": "倍利科",
-      "close": 540.0,
-      "change_pct": -9.395973154362416,
-      "market": "上市"
     }
   ]
 }
