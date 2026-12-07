@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04 19:03:45",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 19:02:41",
   "complete": true,
   "taiex": {
-    "close": 40963.46,
-    "change_pts": -1079.63,
-    "change_pct": -2.57,
-    "trading_amount_yi": 8833.7174883,
-    "transaction_count": 4398910,
-    "avg20_amount_yi": 9378.888759319001,
-    "avg20_txn": 4836029.45
+    "close": 38886.28,
+    "change_pts": -2077.18,
+    "change_pct": -5.07,
+    "trading_amount_yi": 6914.08209105,
+    "transaction_count": 4599374,
+    "avg20_amount_yi": 9286.080055255501,
+    "avg20_txn": 4853149.4
   },
   "breadth": {
     "twse": {
-      "up": 323,
-      "down": 949,
-      "flat": 108,
-      "limit_up": 17,
-      "limit_down": 0,
+      "up": 141,
+      "down": 1192,
+      "flat": 47,
+      "limit_up": 3,
+      "limit_down": 54,
       "total": 1380,
-      "up_pct": 23.4,
-      "down_pct": 68.8,
-      "flat_pct": 7.8,
-      "limit_up_pct": 1.2,
-      "limit_down_pct": 0.0
+      "up_pct": 10.2,
+      "down_pct": 86.4,
+      "flat_pct": 3.4,
+      "limit_up_pct": 0.2,
+      "limit_down_pct": 3.9
     },
     "tpex": {
-      "up": 274,
-      "down": 527,
-      "flat": 64,
-      "limit_up": 24,
-      "limit_down": 3,
+      "up": 114,
+      "down": 699,
+      "flat": 45,
+      "limit_up": 12,
+      "limit_down": 54,
       "total": 900,
-      "up_pct": 30.4,
-      "down_pct": 58.6,
-      "flat_pct": 7.1,
-      "limit_up_pct": 2.7,
-      "limit_down_pct": 0.3
+      "up_pct": 12.7,
+      "down_pct": 77.7,
+      "flat_pct": 5.0,
+      "limit_up_pct": 1.3,
+      "limit_down_pct": 6.0
     }
   },
   "top_gainers": [
     {
-      "code": "6919",
-      "name": "康霈*",
-      "close": 75.9,
-      "change_pct": 10.0,
-      "market": "上市"
-    },
-    {
-      "code": "6690",
-      "name": "安碁資訊",
-      "close": 280.5,
+      "code": "3664",
+      "name": "安瑞-KY",
+      "close": 6.6,
       "change_pct": 10.0,
       "market": "上櫃"
     },
     {
       "code": "6865",
       "name": "偉康科技",
-      "close": 34.1,
-      "change_pct": 10.0,
+      "close": 37.5,
+      "change_pct": 9.970674486803519,
       "market": "上櫃"
     },
     {
-      "code": "7767",
-      "name": "仁大資訊",
-      "close": 74.8,
-      "change_pct": 10.0,
+      "code": "4174",
+      "name": "浩鼎",
+      "close": 86.1,
+      "change_pct": 9.96168582375479,
       "market": "上櫃"
     },
     {
-      "code": "3207",
-      "name": "耀勝",
-      "close": 31.95,
-      "change_pct": 9.982788296041308,
+      "code": "6785",
+      "name": "昱展新藥",
+      "close": 79.5,
+      "change_pct": 9.95850622406639,
+      "market": "上櫃"
+    },
+    {
+      "code": "4706",
+      "name": "大恭",
+      "close": 44.2,
+      "change_pct": 9.950248756218905,
       "market": "上櫃"
     }
   ],
   "top_losers": [
     {
-      "code": "5013",
-      "name": "強新",
-      "close": 45.55,
-      "change_pct": -9.980237154150199,
-      "market": "上櫃"
-    },
-    {
-      "code": "8155",
-      "name": "博智",
-      "close": 217.0,
-      "change_pct": -9.95850622406639,
-      "market": "上櫃"
-    },
-    {
-      "code": "3491",
-      "name": "昇達科",
-      "close": 1620.0,
-      "change_pct": -9.749303621169917,
-      "market": "上櫃"
-    },
-    {
-      "code": "2368",
-      "name": "金像電",
-      "close": 868.0,
-      "change_pct": -9.394572025052192,
+      "code": "2308",
+      "name": "台達電",
+      "close": 1080.0,
+      "change_pct": -10.0,
       "market": "上市"
     },
     {
-      "code": "2345",
-      "name": "智邦",
-      "close": 1565.0,
-      "change_pct": -9.011627906976743,
+      "code": "2312",
+      "name": "金寶",
+      "close": 25.65,
+      "change_pct": -10.0,
+      "market": "上市"
+    },
+    {
+      "code": "3532",
+      "name": "台勝科",
+      "close": 184.5,
+      "change_pct": -10.0,
+      "market": "上市"
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "close": 4590.0,
+      "change_pct": -10.0,
+      "market": "上市"
+    },
+    {
+      "code": "4764",
+      "name": "雙鍵",
+      "close": 92.7,
+      "change_pct": -10.0,
       "market": "上市"
     }
   ]
