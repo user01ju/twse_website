@@ -1,116 +1,116 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 19:03:05",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 19:02:25",
   "complete": true,
   "taiex": {
-    "close": 38976.81,
-    "change_pts": 90.53,
-    "change_pct": 0.23,
-    "trading_amount_yi": 6299.35291773,
-    "transaction_count": 3114756,
-    "avg20_amount_yi": 9084.041580891,
-    "avg20_txn": 4768482.55
+    "close": 38633.29,
+    "change_pts": -343.52,
+    "change_pct": -0.88,
+    "trading_amount_yi": 5667.31023392,
+    "transaction_count": 3216165,
+    "avg20_amount_yi": 8929.2593629125,
+    "avg20_txn": 4732851.0
   },
   "breadth": {
     "twse": {
-      "up": 946,
-      "down": 326,
-      "flat": 103,
-      "limit_up": 19,
-      "limit_down": 0,
-      "total": 1375,
-      "up_pct": 68.8,
-      "down_pct": 23.7,
-      "flat_pct": 7.5,
-      "limit_up_pct": 1.4,
-      "limit_down_pct": 0.0
+      "up": 336,
+      "down": 926,
+      "flat": 116,
+      "limit_up": 8,
+      "limit_down": 2,
+      "total": 1378,
+      "up_pct": 24.4,
+      "down_pct": 67.2,
+      "flat_pct": 8.4,
+      "limit_up_pct": 0.6,
+      "limit_down_pct": 0.1
     },
     "tpex": {
-      "up": 633,
-      "down": 172,
-      "flat": 58,
-      "limit_up": 27,
-      "limit_down": 3,
+      "up": 297,
+      "down": 478,
+      "flat": 84,
+      "limit_up": 12,
+      "limit_down": 2,
       "total": 900,
-      "up_pct": 70.3,
-      "down_pct": 19.1,
-      "flat_pct": 6.4,
-      "limit_up_pct": 3.0,
-      "limit_down_pct": 0.3
+      "up_pct": 33.0,
+      "down_pct": 53.1,
+      "flat_pct": 9.3,
+      "limit_up_pct": 1.3,
+      "limit_down_pct": 0.2
     }
   },
   "top_gainers": [
     {
-      "code": "1476",
-      "name": "儒鴻",
-      "close": 401.5,
+      "code": "6957",
+      "name": "裕慶-KY",
+      "close": 528.0,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "2321",
-      "name": "東訊",
-      "close": 31.35,
+      "code": "8272",
+      "name": "全景軟體",
+      "close": 115.5,
       "change_pct": 10.0,
+      "market": "上櫃"
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "close": 534.0,
+      "change_pct": 9.989701338825952,
       "market": "上市"
     },
     {
-      "code": "6272",
-      "name": "驊陞",
-      "close": 25.3,
-      "change_pct": 10.0,
-      "market": "上市"
+      "code": "6423",
+      "name": "億而得",
+      "close": 77.3,
+      "change_pct": 9.95732574679943,
+      "market": "上櫃"
     },
     {
-      "code": "6919",
-      "name": "康霈*",
-      "close": 75.9,
-      "change_pct": 10.0,
-      "market": "上市"
-    },
-    {
-      "code": "7721",
-      "name": "微程式",
-      "close": 50.6,
-      "change_pct": 10.0,
-      "market": "上市"
+      "code": "4174",
+      "name": "浩鼎",
+      "close": 90.6,
+      "change_pct": 9.951456310679612,
+      "market": "上櫃"
     }
   ],
   "top_losers": [
     {
-      "code": "8155",
-      "name": "博智",
-      "close": 176.0,
-      "change_pct": -9.974424552429667,
+      "code": "2941",
+      "name": "米斯特",
+      "close": 20.4,
+      "change_pct": -9.933774834437086,
       "market": "上櫃"
     },
     {
-      "code": "6751",
-      "name": "智聯服務",
-      "close": 75.2,
-      "change_pct": -9.940119760479043,
+      "code": "3664",
+      "name": "安瑞-KY",
+      "close": 6.54,
+      "change_pct": -9.917355371900827,
       "market": "上櫃"
     },
     {
-      "code": "6697",
-      "name": "東捷資訊",
-      "close": 55.7,
-      "change_pct": -9.870550161812297,
-      "market": "上櫃"
-    },
-    {
-      "code": "6614",
-      "name": "資拓宏宇",
-      "close": 49.0,
-      "change_pct": -9.59409594095941,
+      "code": "2484",
+      "name": "希華",
+      "close": 53.8,
+      "change_pct": -9.882747068676718,
       "market": "上市"
     },
     {
-      "code": "7767",
-      "name": "仁大資訊",
-      "close": 61.0,
-      "change_pct": -9.495548961424333,
+      "code": "8289",
+      "name": "泰藝",
+      "close": 40.35,
+      "change_pct": -9.832402234636872,
       "market": "上櫃"
+    },
+    {
+      "code": "3004",
+      "name": "豐達科",
+      "close": 116.0,
+      "change_pct": -9.72762645914397,
+      "market": "上市"
     }
   ]
 }
