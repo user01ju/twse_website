@@ -1,116 +1,116 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09 19:02:25",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 19:03:08",
   "complete": true,
   "taiex": {
-    "close": 38633.29,
-    "change_pts": -343.52,
-    "change_pct": -0.88,
-    "trading_amount_yi": 5667.31023392,
-    "transaction_count": 3216165,
-    "avg20_amount_yi": 8929.2593629125,
-    "avg20_txn": 4732851.0
+    "close": 38880.12,
+    "change_pts": 246.83,
+    "change_pct": 0.64,
+    "trading_amount_yi": 6063.74928547,
+    "transaction_count": 3005099,
+    "avg20_amount_yi": 8704.0255986405,
+    "avg20_txn": 4623526.65
   },
   "breadth": {
     "twse": {
-      "up": 336,
-      "down": 926,
-      "flat": 116,
-      "limit_up": 8,
-      "limit_down": 2,
-      "total": 1378,
-      "up_pct": 24.4,
-      "down_pct": 67.2,
-      "flat_pct": 8.4,
-      "limit_up_pct": 0.6,
-      "limit_down_pct": 0.1
+      "up": 1094,
+      "down": 184,
+      "flat": 106,
+      "limit_up": 22,
+      "limit_down": 0,
+      "total": 1384,
+      "up_pct": 79.0,
+      "down_pct": 13.3,
+      "flat_pct": 7.7,
+      "limit_up_pct": 1.6,
+      "limit_down_pct": 0.0
     },
     "tpex": {
-      "up": 297,
-      "down": 478,
-      "flat": 84,
-      "limit_up": 12,
-      "limit_down": 2,
+      "up": 637,
+      "down": 164,
+      "flat": 74,
+      "limit_up": 34,
+      "limit_down": 0,
       "total": 900,
-      "up_pct": 33.0,
-      "down_pct": 53.1,
-      "flat_pct": 9.3,
-      "limit_up_pct": 1.3,
-      "limit_down_pct": 0.2
+      "up_pct": 70.8,
+      "down_pct": 18.2,
+      "flat_pct": 8.2,
+      "limit_up_pct": 3.8,
+      "limit_down_pct": 0.0
     }
   },
   "top_gainers": [
     {
-      "code": "6957",
-      "name": "裕慶-KY",
-      "close": 528.0,
-      "change_pct": 10.0,
-      "market": "上市"
-    },
-    {
-      "code": "8272",
-      "name": "全景軟體",
-      "close": 115.5,
+      "code": "4939",
+      "name": "亞電",
+      "close": 49.5,
       "change_pct": 10.0,
       "market": "上櫃"
     },
     {
-      "code": "3044",
-      "name": "健鼎",
-      "close": 534.0,
-      "change_pct": 9.989701338825952,
-      "market": "上市"
-    },
-    {
-      "code": "6423",
-      "name": "億而得",
-      "close": 77.3,
-      "change_pct": 9.95732574679943,
+      "code": "6720",
+      "name": "久昌",
+      "close": 93.5,
+      "change_pct": 10.0,
       "market": "上櫃"
     },
     {
-      "code": "4174",
-      "name": "浩鼎",
-      "close": 90.6,
-      "change_pct": 9.951456310679612,
+      "code": "8088",
+      "name": "品安",
+      "close": 33.55,
+      "change_pct": 10.0,
+      "market": "上櫃"
+    },
+    {
+      "code": "8437",
+      "name": "大地-KY",
+      "close": 11.55,
+      "change_pct": 10.0,
+      "market": "上櫃"
+    },
+    {
+      "code": "8477",
+      "name": "創業家",
+      "close": 13.75,
+      "change_pct": 10.0,
       "market": "上櫃"
     }
   ],
   "top_losers": [
     {
-      "code": "2941",
-      "name": "米斯特",
-      "close": 20.4,
-      "change_pct": -9.933774834437086,
+      "code": "3691",
+      "name": "碩禾",
+      "close": 119.0,
+      "change_pct": -7.392996108949417,
       "market": "上櫃"
     },
     {
-      "code": "3664",
-      "name": "安瑞-KY",
-      "close": 6.54,
-      "change_pct": -9.917355371900827,
+      "code": "4139",
+      "name": "馬光-KY",
+      "close": 28.9,
+      "change_pct": -7.371794871794872,
       "market": "上櫃"
     },
     {
-      "code": "2484",
-      "name": "希華",
-      "close": 53.8,
-      "change_pct": -9.882747068676718,
+      "code": "2465",
+      "name": "麗臺",
+      "close": 106.0,
+      "change_pct": -7.017543859649122,
       "market": "上市"
     },
     {
-      "code": "8289",
-      "name": "泰藝",
-      "close": 40.35,
-      "change_pct": -9.832402234636872,
+      "code": "6762",
+      "name": "達亞",
+      "close": 114.0,
+      "change_pct": -6.938775510204081,
       "market": "上櫃"
     },
     {
-      "code": "3004",
-      "name": "豐達科",
-      "close": 116.0,
-      "change_pct": -9.72762645914397,
-      "market": "上市"
+      "code": "3219",
+      "name": "倚強科",
+      "close": 82.1,
+      "change_pct": -6.91609977324263,
+      "market": "上櫃"
     }
   ]
 }
