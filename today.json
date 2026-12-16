@@ -1,116 +1,116 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15 19:04:04",
-  "complete": true,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 19:03:54",
+  "complete": false,
   "taiex": {
-    "close": 36102.06,
-    "change_pts": -926.11,
-    "change_pct": -2.5,
-    "trading_amount_yi": 6280.25862366,
-    "transaction_count": 4457510,
-    "avg20_amount_yi": 8213.6349672625,
-    "avg20_txn": 4470292.45
+    "close": 36866.52,
+    "change_pts": 764.46,
+    "change_pct": 2.12,
+    "trading_amount_yi": 8955.44782252,
+    "transaction_count": 5197272,
+    "avg20_amount_yi": 8123.8202039894995,
+    "avg20_txn": 4477789.25
   },
   "breadth": {
     "twse": {
-      "up": 247,
-      "down": 1025,
-      "flat": 108,
-      "limit_up": 12,
-      "limit_down": 4,
-      "total": 1380,
-      "up_pct": 17.9,
-      "down_pct": 74.3,
-      "flat_pct": 7.8,
-      "limit_up_pct": 0.9,
-      "limit_down_pct": 0.3
+      "up": 861,
+      "down": 386,
+      "flat": 141,
+      "limit_up": 30,
+      "limit_down": 0,
+      "total": 1388,
+      "up_pct": 62.0,
+      "down_pct": 27.8,
+      "flat_pct": 10.2,
+      "limit_up_pct": 2.2,
+      "limit_down_pct": 0.0
     },
     "tpex": {
-      "up": 207,
-      "down": 602,
-      "flat": 60,
-      "limit_up": 21,
-      "limit_down": 8,
+      "up": 568,
+      "down": 241,
+      "flat": 65,
+      "limit_up": 23,
+      "limit_down": 2,
       "total": 900,
-      "up_pct": 23.0,
-      "down_pct": 66.9,
-      "flat_pct": 6.7,
-      "limit_up_pct": 2.3,
-      "limit_down_pct": 0.9
+      "up_pct": 63.1,
+      "down_pct": 26.8,
+      "flat_pct": 7.2,
+      "limit_up_pct": 2.6,
+      "limit_down_pct": 0.2
     }
   },
   "top_gainers": [
     {
-      "code": "8045",
-      "name": "達運光電",
-      "close": 44.0,
+      "code": "2465",
+      "name": "麗臺",
+      "close": 93.5,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "6221",
-      "name": "晉泰",
-      "close": 50.1,
-      "change_pct": 9.989023051591655,
-      "market": "上櫃"
+      "code": "6215",
+      "name": "和椿",
+      "close": 74.8,
+      "change_pct": 10.0,
+      "market": "上市"
     },
     {
-      "code": "6697",
-      "name": "東捷資訊",
-      "close": 63.9,
-      "change_pct": 9.982788296041308,
-      "market": "上櫃"
+      "code": "3443",
+      "name": "創意",
+      "close": 6605.0,
+      "change_pct": 9.991673605328891,
+      "market": "上市"
     },
     {
-      "code": "5212",
-      "name": "凌網",
-      "close": 56.2,
-      "change_pct": 9.980430528375733,
-      "market": "上櫃"
+      "code": "7786",
+      "name": "東方風能",
+      "close": 90.3,
+      "change_pct": 9.987819732034104,
+      "market": "上市"
     },
     {
-      "code": "6811",
-      "name": "宏碁資訊",
-      "close": 276.0,
-      "change_pct": 9.9601593625498,
-      "market": "上櫃"
+      "code": "8926",
+      "name": "台汽電",
+      "close": 51.9,
+      "change_pct": 9.95762711864407,
+      "market": "上市"
     }
   ],
   "top_losers": [
     {
-      "code": "3285",
-      "name": "微端",
-      "close": 53.1,
-      "change_pct": -10.0,
-      "market": "上櫃"
+      "code": "1538",
+      "name": "正峰",
+      "close": 6.3,
+      "change_pct": -8.695652173913043,
+      "market": "上市"
     },
     {
-      "code": "6590",
-      "name": "普鴻",
-      "close": 167.5,
-      "change_pct": -9.946236559139784,
-      "market": "上櫃"
+      "code": "2712",
+      "name": "遠雄來",
+      "close": 11.95,
+      "change_pct": -7.3643410852713185,
+      "market": "上市"
     },
     {
-      "code": "6865",
-      "name": "偉康科技",
-      "close": 45.3,
-      "change_pct": -9.940357852882704,
-      "market": "上櫃"
+      "code": "7823",
+      "name": "奧義賽博-KY創",
+      "close": 90.2,
+      "change_pct": -6.139438085327783,
+      "market": "上市"
     },
     {
-      "code": "5321",
-      "name": "美而快",
-      "close": 40.45,
-      "change_pct": -9.910913140311802,
-      "market": "上櫃"
+      "code": "7827",
+      "name": "漢康-KY創",
+      "close": 80.1,
+      "change_pct": -5.6537102473498235,
+      "market": "上市"
     },
     {
-      "code": "4979",
-      "name": "華星光",
-      "close": 241.0,
-      "change_pct": -9.906542056074766,
-      "market": "上櫃"
+      "code": "2615",
+      "name": "萬海",
+      "close": 93.0,
+      "change_pct": -5.005107252298264,
+      "market": "上市"
     }
   ]
 }
