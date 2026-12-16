@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16 19:03:54",
-  "complete": false,
+  "generated_at": "2026-12-16 20:03:03",
+  "complete": true,
   "taiex": {
     "close": 36866.52,
     "change_pts": 764.46,
@@ -55,28 +55,49 @@
       "market": "上市"
     },
     {
-      "code": "3443",
-      "name": "創意",
-      "close": 6605.0,
-      "change_pct": 9.991673605328891,
-      "market": "上市"
+      "code": "3485",
+      "name": "敘豐",
+      "close": 154.0,
+      "change_pct": 10.0,
+      "market": "上櫃"
     },
     {
-      "code": "7786",
-      "name": "東方風能",
-      "close": 90.3,
-      "change_pct": 9.987819732034104,
-      "market": "上市"
+      "code": "4743",
+      "name": "合一",
+      "close": 45.65,
+      "change_pct": 10.0,
+      "market": "上櫃"
     },
     {
-      "code": "8926",
-      "name": "台汽電",
-      "close": 51.9,
-      "change_pct": 9.95762711864407,
-      "market": "上市"
+      "code": "5274",
+      "name": "信驊",
+      "close": 11660.0,
+      "change_pct": 10.0,
+      "market": "上櫃"
     }
   ],
   "top_losers": [
+    {
+      "code": "6870",
+      "name": "騰雲",
+      "close": 531.0,
+      "change_pct": -10.0,
+      "market": "上櫃"
+    },
+    {
+      "code": "8932",
+      "name": "智通*",
+      "close": 33.7,
+      "change_pct": -9.893048128342246,
+      "market": "上櫃"
+    },
+    {
+      "code": "8444",
+      "name": "綠河-KY",
+      "close": 2.24,
+      "change_pct": -9.311740890688258,
+      "market": "上櫃"
+    },
     {
       "code": "1538",
       "name": "正峰",
@@ -85,32 +106,11 @@
       "market": "上市"
     },
     {
-      "code": "2712",
-      "name": "遠雄來",
-      "close": 11.95,
-      "change_pct": -7.3643410852713185,
-      "market": "上市"
-    },
-    {
-      "code": "7823",
-      "name": "奧義賽博-KY創",
-      "close": 90.2,
-      "change_pct": -6.139438085327783,
-      "market": "上市"
-    },
-    {
-      "code": "7827",
-      "name": "漢康-KY創",
-      "close": 80.1,
-      "change_pct": -5.6537102473498235,
-      "market": "上市"
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "close": 93.0,
-      "change_pct": -5.005107252298264,
-      "market": "上市"
+      "code": "6690",
+      "name": "安碁資訊",
+      "close": 315.5,
+      "change_pct": -8.550724637681158,
+      "market": "上櫃"
     }
   ]
 }
