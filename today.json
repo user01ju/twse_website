@@ -1,116 +1,116 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16 20:03:03",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 19:06:41",
   "complete": true,
   "taiex": {
-    "close": 36866.52,
-    "change_pts": 764.46,
-    "change_pct": 2.12,
-    "trading_amount_yi": 8955.44782252,
-    "transaction_count": 5197272,
-    "avg20_amount_yi": 8123.8202039894995,
-    "avg20_txn": 4477789.25
+    "close": 38267.23,
+    "change_pts": 1400.71,
+    "change_pct": 3.8,
+    "trading_amount_yi": 7648.65442642,
+    "transaction_count": 3655821,
+    "avg20_amount_yi": 8034.758437064001,
+    "avg20_txn": 4345075.7
   },
   "breadth": {
     "twse": {
-      "up": 861,
-      "down": 386,
-      "flat": 141,
-      "limit_up": 30,
-      "limit_down": 0,
-      "total": 1388,
-      "up_pct": 62.0,
-      "down_pct": 27.8,
-      "flat_pct": 10.2,
-      "limit_up_pct": 2.2,
-      "limit_down_pct": 0.0
+      "up": 1051,
+      "down": 257,
+      "flat": 77,
+      "limit_up": 66,
+      "limit_down": 3,
+      "total": 1385,
+      "up_pct": 75.9,
+      "down_pct": 18.6,
+      "flat_pct": 5.6,
+      "limit_up_pct": 4.8,
+      "limit_down_pct": 0.2
     },
     "tpex": {
-      "up": 568,
-      "down": 241,
-      "flat": 65,
-      "limit_up": 23,
-      "limit_down": 2,
+      "up": 705,
+      "down": 119,
+      "flat": 52,
+      "limit_up": 56,
+      "limit_down": 0,
       "total": 900,
-      "up_pct": 63.1,
-      "down_pct": 26.8,
-      "flat_pct": 7.2,
-      "limit_up_pct": 2.6,
-      "limit_down_pct": 0.2
+      "up_pct": 78.3,
+      "down_pct": 13.2,
+      "flat_pct": 5.8,
+      "limit_up_pct": 6.2,
+      "limit_down_pct": 0.0
     }
   },
   "top_gainers": [
     {
-      "code": "2465",
-      "name": "麗臺",
-      "close": 93.5,
+      "code": "2365",
+      "name": "昆盈",
+      "close": 23.1,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "6215",
-      "name": "和椿",
-      "close": 74.8,
+      "code": "3026",
+      "name": "禾伸堂",
+      "close": 368.5,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "3485",
-      "name": "敘豐",
-      "close": 154.0,
+      "code": "6166",
+      "name": "凌華",
+      "close": 115.5,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     },
     {
-      "code": "4743",
-      "name": "合一",
-      "close": 45.65,
+      "code": "6949",
+      "name": "沛爾*-創",
+      "close": 46.2,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     },
     {
-      "code": "5274",
-      "name": "信驊",
-      "close": 11660.0,
+      "code": "7710",
+      "name": "東擎科技",
+      "close": 121.0,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     }
   ],
   "top_losers": [
     {
-      "code": "6870",
-      "name": "騰雲",
-      "close": 531.0,
-      "change_pct": -10.0,
-      "market": "上櫃"
-    },
-    {
-      "code": "8932",
-      "name": "智通*",
-      "close": 33.7,
-      "change_pct": -9.893048128342246,
-      "market": "上櫃"
-    },
-    {
-      "code": "8444",
-      "name": "綠河-KY",
-      "close": 2.24,
-      "change_pct": -9.311740890688258,
-      "market": "上櫃"
-    },
-    {
-      "code": "1538",
-      "name": "正峰",
-      "close": 6.3,
-      "change_pct": -8.695652173913043,
+      "code": "3040",
+      "name": "遠見",
+      "close": 17.5,
+      "change_pct": -9.793814432989684,
       "market": "上市"
     },
     {
-      "code": "6690",
-      "name": "安碁資訊",
-      "close": 315.5,
-      "change_pct": -8.550724637681158,
+      "code": "3018",
+      "name": "隆銘綠能",
+      "close": 6.79,
+      "change_pct": -9.466666666666667,
+      "market": "上市"
+    },
+    {
+      "code": "3529",
+      "name": "力旺",
+      "close": 3210.0,
+      "change_pct": -8.806818181818182,
       "market": "上櫃"
+    },
+    {
+      "code": "5301",
+      "name": "寶得利",
+      "close": 5.95,
+      "change_pct": -8.461538461538462,
+      "market": "上櫃"
+    },
+    {
+      "code": "5906",
+      "name": "台南-KY",
+      "close": 33.7,
+      "change_pct": -7.7975376196990425,
+      "market": "上市"
     }
   ]
 }
