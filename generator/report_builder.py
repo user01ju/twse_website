@@ -162,7 +162,7 @@ def build(target_date: date) -> "bool | str":
     # still yesterday's data, e.g. when force-rebuilding yesterday's report.)
     actual_date_str = actual_date.strftime("%Y%m%d")
     if actual_date_str != today_str:
-        logger.info(f"Re-fetching TWT84U/FMTQIK for actual date {actual_date_str}")
+        logger.info(f"Re-fetching TWT84U/FMTQIK/index for actual date {actual_date_str}")
         try:
             raw["twse_twt84u"] = twse_client.fetch_twt84u(actual_date_str)
         except Exception as e:
@@ -173,6 +173,11 @@ def build(target_date: date) -> "bool | str":
         except Exception as e:
             logger.warning(f"Re-fetch FMTQIK failed: {e}")
             raw["fmtqik"] = None
+        try:
+            raw["twse_index"] = twse_client.fetch_taiex_index(actual_date_str)
+        except Exception as e:
+            logger.warning(f"Re-fetch index failed: {e}")
+            raw["twse_index"] = None
 
     # ── Today-is-trading-day but data still yesterday? → show "更新中" for today ──
     if actual_date < today_tw and is_trading_day(today_tw) and not FORCE_REBUILD:

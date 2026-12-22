@@ -9,7 +9,7 @@ TPEX_OPENAPI_BASE = "https://www.tpex.org.tw/openapi/v1"
 TWSE_LEGACY_BASE  = "https://www.twse.com.tw"
 
 ENDPOINTS = {
-    # MI_5MINS_HIST: 近5個交易日 OHLC，用最後一筆取當日收盤指數與漲跌
+    # MI_5MINS_HIST: 整個月 OHLC，按日期取當日收盤指數與漲跌
     "twse_index":       f"{TWSE_LEGACY_BASE}/indicesReport/MI_5MINS_HIST",
     "twse_stock_all":   f"{TWSE_LEGACY_BASE}/exchangeReport/STOCK_DAY_ALL",
     "twse_bfi82u":      f"{TWSE_LEGACY_BASE}/fund/BFI82U",   # 上市三大法人彙總

@@ -46,7 +46,8 @@ def _greg_to_roc(greg8: str) -> str:
 
 def fetch_taiex_index(date_str: str = None) -> list[dict]:
     """
-    MI_5MINS_HIST — 近5個交易日 OHLC。取最後一筆計算當日收盤指數與漲跌，
+    MI_5MINS_HIST — date 只選月份，回整個月的 OHLC，盤中還含當日即時值。
+    所以取 date_str 當天（或之前最近一個交易日）那筆算收盤指數與漲跌，不能直接拿最後一筆。
     回傳與 OpenAPI MI_INDEX 相同欄位的 list[dict]，供 index_stats.py 直接使用。
     """
     if date_str is None:
@@ -57,9 +58,10 @@ def fetch_taiex_index(date_str: str = None) -> list[dict]:
     if data.get("stat") not in ("OK", "ok"):
         raise FetchError(f"MI_5MINS_HIST stat={data.get('stat')}: {data.get('msg', '')}")
 
-    rows = data.get("data", [])
+    roc = f"{int(date_str[:4]) - 1911}/{date_str[4:6]}/{date_str[6:]}"
+    rows = [r for r in data.get("data", []) if r[0].strip() <= roc]
     if not rows:
-        raise FetchError("MI_5MINS_HIST: no data rows")
+        raise FetchError(f"MI_5MINS_HIST: no data rows up to {date_str}")
 
     # rows[i] = [日期('115/05/08'), 開盤指數, 最高指數, 最低指數, 收盤指數]
     last   = rows[-1]
