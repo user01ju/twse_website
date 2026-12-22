@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21 19:03:30",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 19:04:29",
   "complete": true,
   "taiex": {
-    "close": 39520.69,
-    "change_pts": 1083.31,
-    "change_pct": 2.82,
-    "trading_amount_yi": 7536.52950258,
-    "transaction_count": 3712967,
-    "avg20_amount_yi": 7916.9101183944995,
-    "avg20_txn": 4083687.95
+    "close": 38667.49,
+    "change_pts": -853.2,
+    "change_pct": -2.16,
+    "trading_amount_yi": 7313.93447275,
+    "transaction_count": 3904094,
+    "avg20_amount_yi": 8066.3269032675,
+    "avg20_txn": 4144395.55
   },
   "breadth": {
     "twse": {
-      "up": 1097,
-      "down": 206,
-      "flat": 80,
-      "limit_up": 28,
-      "limit_down": 0,
-      "total": 1383,
-      "up_pct": 79.3,
-      "down_pct": 14.9,
-      "flat_pct": 5.8,
-      "limit_up_pct": 2.0,
-      "limit_down_pct": 0.0
+      "up": 550,
+      "down": 703,
+      "flat": 125,
+      "limit_up": 20,
+      "limit_down": 5,
+      "total": 1378,
+      "up_pct": 39.9,
+      "down_pct": 51.0,
+      "flat_pct": 9.1,
+      "limit_up_pct": 1.5,
+      "limit_down_pct": 0.4
     },
     "tpex": {
-      "up": 591,
-      "down": 223,
-      "flat": 61,
-      "limit_up": 35,
-      "limit_down": 4,
+      "up": 380,
+      "down": 390,
+      "flat": 88,
+      "limit_up": 29,
+      "limit_down": 0,
       "total": 903,
-      "up_pct": 65.4,
-      "down_pct": 24.7,
-      "flat_pct": 6.8,
-      "limit_up_pct": 3.9,
-      "limit_down_pct": 0.4
+      "up_pct": 42.1,
+      "down_pct": 43.2,
+      "flat_pct": 9.7,
+      "limit_up_pct": 3.2,
+      "limit_down_pct": 0.0
     }
   },
   "top_gainers": [
     {
-      "code": "7872",
-      "name": "登豐",
-      "close": 33.2,
-      "change_pct": 22.96296296296296,
+      "code": "7801",
+      "name": "華芸科技",
+      "close": 91.5,
+      "change_pct": 28.691983122362867,
       "market": "上櫃"
     },
     {
-      "code": "7843",
-      "name": "英柏得",
-      "close": 44.3,
-      "change_pct": 13.299232736572892,
-      "market": "上市"
-    },
-    {
-      "code": "4565",
-      "name": "宏偉",
-      "close": 93.0,
-      "change_pct": 10.189573459715637,
-      "market": "上櫃"
-    },
-    {
-      "code": "3005",
-      "name": "神基",
+      "code": "7823",
+      "name": "奧義賽博-KY創",
       "close": 121.0,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "6183",
-      "name": "關貿",
-      "close": 115.5,
+      "code": "3115",
+      "name": "富榮綱",
+      "close": 7.15,
       "change_pct": 10.0,
-      "market": "上市"
+      "market": "上櫃"
+    },
+    {
+      "code": "3664",
+      "name": "安瑞-KY",
+      "close": 7.04,
+      "change_pct": 10.0,
+      "market": "上櫃"
+    },
+    {
+      "code": "5212",
+      "name": "凌網",
+      "close": 70.4,
+      "change_pct": 10.0,
+      "market": "上櫃"
     }
   ],
   "top_losers": [
     {
-      "code": "3466",
-      "name": "德晉",
-      "close": 23.0,
-      "change_pct": -9.980430528375733,
-      "market": "上櫃"
+      "code": "3037",
+      "name": "欣興",
+      "close": 586.0,
+      "change_pct": -9.984639016897082,
+      "market": "上市"
     },
     {
-      "code": "1591",
-      "name": "駿吉-KY",
-      "close": 48.0,
-      "change_pct": -9.943714821763603,
-      "market": "上櫃"
+      "code": "7835",
+      "name": "永悅健康-創",
+      "close": 8.91,
+      "change_pct": -9.908998988877652,
+      "market": "上市"
     },
     {
-      "code": "4304",
-      "name": "勝昱",
-      "close": 12.7,
-      "change_pct": -9.929078014184396,
-      "market": "上櫃"
+      "code": "2466",
+      "name": "冠西電",
+      "close": 373.0,
+      "change_pct": -9.903381642512077,
+      "market": "上市"
     },
     {
-      "code": "6616",
-      "name": "特昇-KY",
-      "close": 6.3,
-      "change_pct": -9.871244635193133,
-      "market": "上櫃"
+      "code": "2345",
+      "name": "智邦",
+      "close": 1660.0,
+      "change_pct": -9.782608695652174,
+      "market": "上市"
     },
     {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "close": 42.5,
-      "change_pct": -9.862142099681867,
+      "code": "8996",
+      "name": "高力",
+      "close": 1260.0,
+      "change_pct": -9.67741935483871,
       "market": "上市"
     }
   ]
