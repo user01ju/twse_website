@@ -90,15 +90,15 @@ gh workflow run --repo user01ju/twse_website daily_update.yml -f skip_verify=tru
 
 | check-id | 驗什麼 |
 |---|---|
-| `t86-vs-bfi82u` | **T86 個股淨買賣 Σ ≈ BFI82U 彙總** |
+| `t86-vs-bfi82u` | **T86 個股買賣 Σ ≈ BFI82U 彙總（兩邊都不含自營商避險）** |
 | `taiex-close-vs-official` | 加權指數 close vs MI_INDEX |
 | `breadth-vs-official` | 漲跌家數 vs 官方市場統計端點重算 |
 | `exdiv-ref-coverage` | 交易所標無比價的個股，exrights 要有參考價 |
 | `exdiv-not-fake-flat` | 除息日 `change_pct` 不得為假 0 |
 
-**`t86-vs-bfi82u` 是四個 repo 裡最有價值的一條**：兩個獨立端點互驗，單位錯、漏股、parse 壞都會現形。門檻 gross ±3% / net ±1%（T86 是個股明細加總、BFI82U 是官方彙總，兩者本來就有零股與盤後定價的細微差異）。實測 2026-07-31：買進 5,003億 vs 4,988億（+0.31%）。
+**`t86-vs-bfi82u` 是四個 repo 裡最有價值的一條**：兩個獨立端點互驗，單位錯、漏股、parse 壞都會現形。門檻 gross ±3% / net ±1%。股數用當日均價（成交金額/成交股數）換算，不用收盤價——盤中振幅大的日子收盤價自己就會偏 4%。避險要剔除：2026-12-01 起 BFI82U 的自營商(避險)不再包含造市商／流動量提供者，T86 仍包含，那一列會差好幾倍。2026-11/12 重放都在 ±0.3% 內。
 
-`exdiv-not-fake-flat` 是 2026-07-30「除息 X → 假平盤」bug 的迴歸測試（見 llm_wiki: twse-exdiv-change-x-zero-pct）。做法是比對 ref-aware 重算的持平家數與 naive（直接吃交易所漲跌欄）的差異，確認除權息基準有生效。
+`exdiv-not-fake-flat` 是 2026-07-30「除息 X → 假平盤」bug 的迴歸測試（見 llm_wiki: twse-exdiv-change-x-zero-pct）。做法是看 today.json 的持平家數比較靠近 ref-aware 重算還是 naive（直接吃交易所漲跌欄），確認除權息基準有生效；不要求完全相等，兩個官方端點對無比價股的漲跌標示偶爾差一兩檔（容差同 `breadth-vs-official`）。
 
 外部源掛掉／超時／非 200 一律 SKIP。呼叫上限 3 次、間隔 ≥1 秒。
 

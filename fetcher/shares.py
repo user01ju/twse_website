@@ -50,11 +50,16 @@ def _fetch() -> dict[str, float]:
 
 
 def update() -> bool:
-    """重抓並寫入快取。抓到的筆數太少就保留舊檔，回 False。"""
+    """重抓並寫入快取（併在舊快取上）。抓到的筆數太少就保留舊檔，回 False。
+
+    要合併而不是覆蓋：上市單邊就 1000+ 檔、過得了 _MIN_ROWS，TPEX 那邊抓失敗時
+    整批覆蓋會讓上櫃股數（→ 市值比）全部消失。下市股殘留無妨，它們不會有收盤價。
+    """
     fresh = _fetch()
     if len(fresh) < _MIN_ROWS:
         logger.warning(f"shares: 只抓到 {len(fresh)} 檔（門檻 {_MIN_ROWS}）→ 保留舊快取")
         return False
+    fresh = {**load(), **fresh}
     _PATH.parent.mkdir(parents=True, exist_ok=True)
     _PATH.write_text(json.dumps(fresh, ensure_ascii=False), encoding="utf-8")
     logger.info(f"shares cache saved: {_PATH} ({len(fresh)} 檔)")

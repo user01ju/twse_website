@@ -69,9 +69,9 @@ _MIN_WINDOW_DAYS = 200
 # 法人流向窗口（第 5/6 區塊）的天數下限。滿窗 20 天，少於 10 天加速度就不判了。
 _MIN_FLOW_DAYS = 10
 
-# T86 個股股數 × 收盤價 Σ vs BFI82U 金額。差異來源是「收盤價 ≠ 當日成交均價」，
-# 2026-07-31 實測買進 +0.31% / 賣出 +0.19%（那天大盤 +7.98%，波動已算大）。
-# 3% 給足空間，8% 以上幾乎不可能是均價偏差，一定是單位錯/漏股/parse 壞。
+# T86 個股股數 × 當日均價 Σ vs BFI82U 金額，**兩邊都不含自營商(避險)**（理由見檢查函式）。
+# 用均價（成交金額/成交股數）不用收盤價：盤中振幅大的日子收盤價會自己偏 4%（2026-12-16）。
+# 2026-11/12 抽 6 天實測都在 ±0.3% 內；3% 給足空間，8% 以上一定是單位錯/漏股/parse 壞。
 T86_GROSS_TOL_PASS = 3.0
 T86_GROSS_TOL_WARN = 8.0
 # 淨額是大數相減，直接看相對誤差會在 net≈0 時爆掉 → 用「淨額差 / 買進總額」正規化。
@@ -526,48 +526,53 @@ def check_exrights_cache_fresh(ctx: Ctx):
 # Tier B — 交叉源（共用 3 次外部呼叫：MI_INDEX / T86 / BFI82U）
 # ══════════════════════════════════════════════════════════════════════════
 def check_t86_vs_bfi82u(ctx: Ctx):
-    """T86（by stock，單位=股）Σ × 收盤價  ≈  BFI82U（彙總，單位=元）。
+    """T86（by stock，單位=股）Σ × 均價  ≈  BFI82U（彙總，單位=元），不含自營商(避險)。
 
     兩個完全獨立的端點，維度也不同（股數 vs 金額），所以單位換算錯、漏股、
-    parse 壞、universe 抓錯都會現形。差異的唯一合法來源是「收盤價 ≠ 成交均價」。
-    收盤價取自 MI_INDEX 的每日收盤行情表（同樣是 ALLBUT0999 universe，跟 T86
+    parse 壞、universe 抓錯都會現形。差異的唯一合法來源是「均價 ≠ 法人成交價」。
+    均價取自 MI_INDEX 的每日收盤行情表（同樣是 ALLBUT0999 universe，跟 T86
     一對一），不是 pipeline 用的 STOCK_DAY_ALL —— 刻意換源。
+
+    避險要剔除：2026-12-01 起 BFI82U 的自營商(避險)不再包含造市商/流動量提供者
+    （附註 2），T86 個股表仍然包含 → 那一列差 5~10 倍，跟資料對錯無關。
     """
     t86 = ctx.t86()
     bfi = ctx.bfi82u()
     rows, fidx = ctx.mi_quotes()
 
-    closes = {}
-    ci = fidx["收盤價"]
+    avgs = {}
+    vi, ai = fidx["成交股數"], fidx["成交金額"]
     for r in rows:
         code = str(r[0]).strip()
-        c = parse_num(r[ci])
-        if code and c > 0:
-            closes[code] = c
+        vol = parse_num(r[vi])
+        if code and vol > 0:
+            avgs[code] = parse_num(r[ai]) / vol
 
     tf = t86.get("fields") or []
-    buy_i = [i for i, n in enumerate(tf) if "買進股數" in n]
-    sell_i = [i for i, n in enumerate(tf) if "賣出股數" in n]
-    net_i = next((i for i, n in enumerate(tf) if n.startswith("三大法人買賣超")), None)
-    if not buy_i or not sell_i or net_i is None:
+    buy_i = [i for i, n in enumerate(tf) if "買進股數" in n and "避險" not in n]
+    sell_i = [i for i, n in enumerate(tf) if "賣出股數" in n and "避險" not in n]
+    if not buy_i or not sell_i:
         return FAIL, f"T86 欄位無法辨識：{tf}"
 
-    t_buy = t_sell = t_net = 0.0
+    t_buy = t_sell = 0.0
     no_price = 0
     for r in t86.get("data") or []:
-        p = closes.get(str(r[0]).strip())
+        p = avgs.get(str(r[0]).strip())
         if not p:
             no_price += 1
             continue
         t_buy += sum(parse_num(r[i]) for i in buy_i) * p
         t_sell += sum(parse_num(r[i]) for i in sell_i) * p
-        t_net += parse_num(r[net_i]) * p
+    t_net = t_buy - t_sell
 
     bl = {str(x[0]).strip(): x for x in bfi.get("data") or []}
     total = bl.get("合計")
     if not total:
         return FAIL, f"BFI82U 找不到『合計』列：{list(bl)}"
-    b_buy, b_sell, b_net = (parse_num(total[1]), parse_num(total[2]), parse_num(total[3]))
+    hedge = bl.get("自營商(避險)")
+    if not hedge:
+        return FAIL, f"BFI82U 找不到『自營商(避險)』列：{list(bl)}"
+    b_buy, b_sell, b_net = (parse_num(total[i]) - parse_num(hedge[i]) for i in (1, 2, 3))
     if b_buy <= 0:
         return FAIL, f"BFI82U 合計買進金額 = {b_buy}，無法比對"
 
@@ -575,12 +580,12 @@ def check_t86_vs_bfi82u(ctx: Ctx):
     d_sell = (t_sell - b_sell) / b_sell * 100 if b_sell else 0.0
     d_net = (t_net - b_net) / b_buy * 100      # 用買進總額正規化，避免 net≈0 時爆掉
 
-    msg = (f"{ctx.report_date} T86Σ vs BFI82U：買進 {t_buy/1e8:,.0f}億 vs "
+    msg = (f"{ctx.report_date} T86Σ vs BFI82U（不含避險）：買進 {t_buy/1e8:,.0f}億 vs "
            f"{b_buy/1e8:,.0f}億 ({d_buy:+.2f}%)，賣出 {t_sell/1e8:,.0f}億 vs "
            f"{b_sell/1e8:,.0f}億 ({d_sell:+.2f}%)，淨額 {t_net/1e8:,.0f}億 vs "
            f"{b_net/1e8:,.0f}億 (差額佔買進總額 {d_net:+.2f}%)；"
            f"門檻 gross ±{T86_GROSS_TOL_PASS}% / net ±{T86_NET_TOL_PASS}%"
-           f"，{no_price} 檔無收盤價")
+           f"，{no_price} 檔無成交均價")
     worst_gross = max(abs(d_buy), abs(d_sell))
     if worst_gross > T86_GROSS_TOL_WARN or abs(d_net) > T86_NET_TOL_WARN:
         return FAIL, msg
@@ -705,9 +710,11 @@ def check_exdiv_not_fake_flat(ctx: Ctx):
     """2026-07-30『除息 X → 假平盤』的迴歸測試。
 
     重算兩次上市持平家數：naive（完全照交易所漲跌欄，除息股一律 flat）與
-    ref-aware（有參考價就用 close vs ref）。today.json 必須等於 ref-aware；
-    等於 naive 而不等於 ref-aware，就代表 ex_refs 沒有傳進 market_breadth，
-    bug 復發。這是對**產出**的檢查，不是對函數的檢查。
+    ref-aware（有參考價就用 close vs ref）。today.json 必須比較靠近
+    ref-aware；靠近 naive 就代表 ex_refs 沒有傳進 market_breadth，bug 復發。
+    不要求完全相等：STOCK_DAY_ALL 與 MI_INDEX 對無比價(X)股的漲跌偶爾差一兩檔
+    （2026-12-17 收盤價全同、77 vs 78，被舊版判成假 FAIL），容差同 breadth-vs-official。
+    這是對**產出**的檢查，不是對函數的檢查。
     """
     ours = (ctx.today_json.get("breadth") or {}).get("twse") or {}
     if not ours.get("total"):
@@ -720,11 +727,14 @@ def check_exdiv_not_fake_flat(ctx: Ctx):
                       f"（naive flat = ref-aware flat = {aware}），這條區分不出差異")
     msg = (f"{ctx.report_date} 上市持平家數 today.json {mine}，"
            f"ref-aware 重算 {aware}，naive（吃交易所漲跌欄）{naive}")
-    if mine == aware:
-        return PASS, msg + " — 除權息基準有生效"
-    if mine == naive:
-        return FAIL, msg + " — 等於 naive，除息股被算成假平盤（7/30 bug 復發）"
-    return FAIL, msg + " — 三者都不同，漲跌基準邏輯與兩種算法都對不上"
+    d_aware, d_naive = abs(mine - aware), abs(mine - naive)
+    if d_naive < d_aware:
+        return FAIL, msg + " — 比較靠近 naive，除息股被算成假平盤（7/30 bug 復發）"
+    if d_aware > BREADTH_ABS_TOL_PASS:
+        return FAIL, msg + " — 離兩種算法都太遠，漲跌基準邏輯對不上"
+    if d_aware == d_naive:
+        return WARN, msg + " — 剛好在兩者中間，分不出除權息基準有沒有生效"
+    return PASS, msg + " — 除權息基準有生效"
 
 
 # ══════════════════════════════════════════════════════════════════════════
