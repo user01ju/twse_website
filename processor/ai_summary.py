@@ -207,8 +207,8 @@ def build(sections: dict, date_str: str) -> dict:
     prompt = _build_prompt(sections, date_str)
     client = anthropic.Anthropic(api_key=api_key)
     msg = client.beta.messages.create(
-        model="claude-opus-5-5",
-        # Opus 5.5 思考恆開，max_tokens 是 thinking + 正文的共用上限；給太緊會讓摘要
+        model="claude-opus-5-6",
+        # Opus 5.6 思考恆開，max_tokens 是 thinking + 正文的共用上限；給太緊會讓摘要
         # 靜默截斷在區塊中間（不報錯，殘缺 HTML 直接上線）。
         max_tokens=16000,
         output_config={"effort": "medium", "format": {"type": "json_schema", "schema": _SCHEMA}},
@@ -220,6 +220,10 @@ def build(sections: dict, date_str: str) -> dict:
     # 安全分類器擋下時是 HTTP 200 + content: []，不是 exception → 沒 guard 會 IndexError
     if msg.stop_reason == "refusal" or not msg.content:
         raise RuntimeError(f"AI summary refused by model (stop_reason={msg.stop_reason})")
+    # Opus 5.6 起 schema 對不上也是 HTTP 200（stop_reason=schema_enforcement_failed），
+    # 跟 max_tokens 截斷一樣，內容可能是半截 JSON，不能拿來解析。
+    if msg.stop_reason != "end_turn":
+        raise RuntimeError(f"AI summary 未正常結束（stop_reason={msg.stop_reason}）")
     # content[0] 不保證是文字：Opus 5 的 adaptive thinking 會把 ThinkingBlock 排在最前面，
     # 舊寫法 msg.content[0].text 這時候是 AttributeError。thinking 何時出現不固定，
     # 所以這是「有時候整份摘要不見」的隨機故障（_safe 接住，報告照出但少一塊）。
