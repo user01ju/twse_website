@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22 19:04:29",
-  "complete": true,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 19:02:51",
+  "complete": false,
   "taiex": {
-    "close": 38667.49,
-    "change_pts": -853.2,
-    "change_pct": -2.16,
-    "trading_amount_yi": 7313.93447275,
-    "transaction_count": 3904094,
-    "avg20_amount_yi": 8066.3269032675,
-    "avg20_txn": 4144395.55
+    "close": 37271.13,
+    "change_pts": -1396.36,
+    "change_pct": -3.61,
+    "trading_amount_yi": 7329.87265306,
+    "transaction_count": 4641224,
+    "avg20_amount_yi": 7817.9395514735,
+    "avg20_txn": 4073761.3
   },
   "breadth": {
     "twse": {
-      "up": 550,
-      "down": 703,
-      "flat": 125,
-      "limit_up": 20,
-      "limit_down": 5,
-      "total": 1378,
-      "up_pct": 39.9,
-      "down_pct": 51.0,
-      "flat_pct": 9.1,
-      "limit_up_pct": 1.5,
-      "limit_down_pct": 0.4
+      "up": 244,
+      "down": 1051,
+      "flat": 81,
+      "limit_up": 13,
+      "limit_down": 26,
+      "total": 1376,
+      "up_pct": 17.7,
+      "down_pct": 76.4,
+      "flat_pct": 5.9,
+      "limit_up_pct": 0.9,
+      "limit_down_pct": 1.9
     },
     "tpex": {
-      "up": 380,
-      "down": 390,
-      "flat": 88,
-      "limit_up": 29,
-      "limit_down": 0,
+      "up": 219,
+      "down": 592,
+      "flat": 50,
+      "limit_up": 24,
+      "limit_down": 29,
       "total": 903,
-      "up_pct": 42.1,
-      "down_pct": 43.2,
-      "flat_pct": 9.7,
-      "limit_up_pct": 3.2,
-      "limit_down_pct": 0.0
+      "up_pct": 24.3,
+      "down_pct": 65.6,
+      "flat_pct": 5.5,
+      "limit_up_pct": 2.7,
+      "limit_down_pct": 3.2
     }
   },
   "top_gainers": [
     {
-      "code": "7801",
-      "name": "華芸科技",
-      "close": 91.5,
-      "change_pct": 28.691983122362867,
-      "market": "上櫃"
-    },
-    {
-      "code": "7823",
-      "name": "奧義賽博-KY創",
-      "close": 121.0,
+      "code": "3447",
+      "name": "展達",
+      "close": 23.1,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "3115",
-      "name": "富榮綱",
-      "close": 7.15,
+      "code": "6550",
+      "name": "北極星藥業-KY",
+      "close": 20.9,
       "change_pct": 10.0,
-      "market": "上櫃"
+      "market": "上市"
     },
     {
-      "code": "3664",
-      "name": "安瑞-KY",
-      "close": 7.04,
-      "change_pct": 10.0,
-      "market": "上櫃"
+      "code": "6541",
+      "name": "泰福-KY",
+      "close": 27.6,
+      "change_pct": 9.9601593625498,
+      "market": "上市"
     },
     {
-      "code": "5212",
-      "name": "凌網",
-      "close": 70.4,
-      "change_pct": 10.0,
-      "market": "上櫃"
+      "code": "2349",
+      "name": "錸德",
+      "close": 9.51,
+      "change_pct": 9.942196531791907,
+      "market": "上市"
+    },
+    {
+      "code": "5203",
+      "name": "訊連",
+      "close": 71.9,
+      "change_pct": 9.938837920489297,
+      "market": "上市"
     }
   ],
   "top_losers": [
     {
-      "code": "3037",
-      "name": "欣興",
-      "close": 586.0,
-      "change_pct": -9.984639016897082,
+      "code": "3026",
+      "name": "禾伸堂",
+      "close": 301.5,
+      "change_pct": -10.0,
       "market": "上市"
     },
     {
-      "code": "7835",
-      "name": "永悅健康-創",
-      "close": 8.91,
-      "change_pct": -9.908998988877652,
+      "code": "3443",
+      "name": "創意",
+      "close": 6030.0,
+      "change_pct": -10.0,
       "market": "上市"
     },
     {
-      "code": "2466",
-      "name": "冠西電",
-      "close": 373.0,
-      "change_pct": -9.903381642512077,
+      "code": "3605",
+      "name": "宏致",
+      "close": 99.9,
+      "change_pct": -10.0,
       "market": "上市"
     },
     {
-      "code": "2345",
-      "name": "智邦",
-      "close": 1660.0,
-      "change_pct": -9.782608695652174,
+      "code": "4583",
+      "name": "台灣精銳",
+      "close": 391.5,
+      "change_pct": -10.0,
       "market": "上市"
     },
     {
-      "code": "8996",
-      "name": "高力",
-      "close": 1260.0,
-      "change_pct": -9.67741935483871,
+      "code": "6213",
+      "name": "聯茂",
+      "close": 392.0,
+      "change_pct": -9.988518943742825,
       "market": "上市"
     }
   ]
