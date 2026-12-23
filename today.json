@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 21:55:12",
-  "complete": false,
+  "generated_at": "2026-12-23 22:04:32",
+  "complete": true,
   "taiex": {
     "close": 37271.13,
     "change_pts": -1396.36,
@@ -14,14 +14,14 @@
   "breadth": {
     "twse": {
       "up": 244,
-      "down": 1051,
-      "flat": 81,
+      "down": 1054,
+      "flat": 78,
       "limit_up": 13,
       "limit_down": 26,
       "total": 1376,
       "up_pct": 17.7,
-      "down_pct": 76.4,
-      "flat_pct": 5.9,
+      "down_pct": 76.6,
+      "flat_pct": 5.7,
       "limit_up_pct": 0.9,
       "limit_down_pct": 1.9
     },
@@ -55,25 +55,25 @@
       "market": "上市"
     },
     {
-      "code": "6541",
-      "name": "泰福-KY",
-      "close": 27.6,
-      "change_pct": 9.9601593625498,
-      "market": "上市"
+      "code": "8477",
+      "name": "創業家",
+      "close": 16.5,
+      "change_pct": 10.0,
+      "market": "上櫃"
     },
     {
-      "code": "2349",
-      "name": "錸德",
-      "close": 9.51,
-      "change_pct": 9.942196531791907,
-      "market": "上市"
+      "code": "6865",
+      "name": "偉康科技",
+      "close": 66.1,
+      "change_pct": 9.983361064891847,
+      "market": "上櫃"
     },
     {
-      "code": "5203",
-      "name": "訊連",
-      "close": 71.9,
-      "change_pct": 9.938837920489297,
-      "market": "上市"
+      "code": "6588",
+      "name": "東典光電",
+      "close": 90.4,
+      "change_pct": 9.97566909975669,
+      "market": "上櫃"
     }
   ],
   "top_losers": [
@@ -106,11 +106,11 @@
       "market": "上市"
     },
     {
-      "code": "6213",
-      "name": "聯茂",
-      "close": 392.0,
-      "change_pct": -9.988518943742825,
-      "market": "上市"
+      "code": "5274",
+      "name": "信驊",
+      "close": 10620.0,
+      "change_pct": -10.0,
+      "market": "上櫃"
     }
   ]
 }
