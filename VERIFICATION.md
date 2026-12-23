@@ -69,6 +69,8 @@ gh workflow run --repo user01ju/twse_website daily_update.yml -f skip_verify=tru
 
 刻意**不**做熔斷（今天紅過就整天不再跑）：盤後資料齊全時間不定，重試迴圈是本專案自我修復的機制，停掉它會讓暫時性失敗變成整天停更。
 
+**最後一班例外**（2026-12-23）：Tier A 把當日 partial 判 PASS，所以整晚沒出報告也是綠燈。23:00 那班部署後會再查一次當日完整報告，沒有就亮紅燈。
+
 副作用是「job 綠燈但沒部署」的狀態會存在。最後的「輸出執行結果」步驟會明講這件事，log 裡也有 warning。
 
 ## Tier A（6 條，零外部呼叫）

@@ -206,3 +206,33 @@ jobs:
           else
             echo "發生錯誤（exit $RESULT），等待下次重試"
           fi
+
+      # 19:00–22:00 沒出完整報告是正常重試，不吵；23:00 是最後一班，再沒有就是今天停更。
+      # 放在部署之後：半成品 today.json 照樣上線，只是這班變紅讓 GitHub 寄信。
+      # 驗證 FAIL 的情況報告已在 output/，這裡會過，不重複告警（上面那步已經紅過）。
+      - name: 最後一班檢查當日報告（沒有就亮紅燈）
+        if: steps.timecheck.outputs.skip != 'true'
+        run: |
+          if [ "$(TZ=Asia/Taipei date +%H)" != "23" ]; then
+            echo "還有後續班次，不檢查"
+            exit 0
+          fi
+          python - <<'PY'
+          import json, sys
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          from fetcher.market_calendar import is_trading_day
+
+          today = datetime.now(ZoneInfo("Asia/Taipei")).date()
+          if not is_trading_day(today):
+              sys.exit(print(f"{today} 非交易日，不檢查"))
+          tj = Path("output/today.json")
+          tj = json.loads(tj.read_text(encoding="utf-8")) if tj.exists() else {}
+          if (Path(f"output/reports/{today}.html").exists()
+                  and tj.get("date") == today.isoformat() and tj.get("complete")):
+              sys.exit(print(f"{today} 完整報告已產生"))
+          print(f"::error::{today} 最後一班仍沒有完整報告（today.json date={tj.get('date')} complete={tj.get('complete')}），"
+                "原因見「執行資料抓取與報告生成」的 log")
+          sys.exit(1)
+          PY
