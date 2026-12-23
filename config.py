@@ -17,6 +17,7 @@ ENDPOINTS = {
     "twse_twt84u":      f"{TWSE_LEGACY_BASE}/exchangeReport/TWT84U",  # 漲跌停參考價
     "twse_holidays":    f"{TWSE_LEGACY_BASE}/holidaySchedule/holidaySchedule",
     "tpex_daily":       f"{TPEX_OPENAPI_BASE}/tpex_mainboard_daily_close_quotes",
+    "tpex_daily_lite":  f"{TPEX_OPENAPI_BASE}/tpex_mainboard_quotes",  # 不含權證的小包（360KB vs 5.4MB）
     "tpex_highlight":   f"{TPEX_OPENAPI_BASE}/tpex_mainborad_highlight",  # note: typo in TPEX API name
     "tpex_3insti_sum":  f"{TPEX_OPENAPI_BASE}/tpex_3insti_summary",
     "tpex_3insti_qfii": f"{TPEX_OPENAPI_BASE}/tpex_3insti_qfii_trading",

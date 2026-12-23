@@ -116,6 +116,13 @@ def fetch_daily_quotes(target: date = None) -> list[dict]:
     return _filter_date(records, target or date.today())
 
 
+def fetch_daily_quotes_lite(target: date = None) -> list[dict]:
+    """tpex_daily 的備援小包：價格相同，量值不含零股/盤後（隔天 _refresh_prev_day 會用終版覆蓋）。"""
+    records = _filter_date(_get(ENDPOINTS["tpex_daily_lite"]), target or date.today())
+    # 無成交在這支是 '----'，統一成 tpex_daily 的 '---'
+    return [{k: "---" if v == "----" else v for k, v in r.items()} for r in records]
+
+
 def fetch_3insti_summary(target: date = None) -> list[dict]:
     """TPEX 上櫃三大法人彙總."""
     records = _get(ENDPOINTS["tpex_3insti_sum"])

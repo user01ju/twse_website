@@ -123,6 +123,7 @@ def build(target_date: date) -> "bool | str":
         "twse_t86":    (twse_client.fetch_t86,           []),
         "twse_twt84u":    (twse_client.fetch_twt84u,         [today_str]),
         "tpex_daily":     (tpex_client.fetch_daily_quotes,   [target_date]),
+        "tpex_daily_lite": (tpex_client.fetch_daily_quotes_lite, [target_date]),
         "tpex_highlight": (tpex_client.fetch_highlight,       [target_date]),
         "tpex_3sum":   (tpex_client.fetch_3insti_summary,[target_date]),
         "tpex_qfii":   (tpex_client.fetch_3insti_qfii,   [target_date]),
@@ -131,6 +132,11 @@ def build(target_date: date) -> "bool | str":
         "tpex_esb":    (tpex_client.fetch_esb_quotes,    [target_date]),
         "fmtqik":      (twse_client.fetch_fmtqik,        [today_str]),
     })
+
+    # tpex_daily 含權證 5.4MB，GitHub runner 連 TPEX 慢時常撞 90s 上限（2026-12-23 連四班）
+    if not raw.get("tpex_daily") and raw.get("tpex_daily_lite"):
+        logger.warning("tpex_daily 沒抓到，改用 tpex_daily_lite（量值不含零股/盤後）")
+        raw["tpex_daily"] = raw["tpex_daily_lite"]
 
     # Determine actual data date from STOCK_DAY_ALL / MI_5MINS_HIST response
     actual_date = _detect_data_date(raw.get("twse_stocks"), raw.get("twse_index"))
