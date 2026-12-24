@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23 22:04:32",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 19:03:35",
   "complete": true,
   "taiex": {
-    "close": 37271.13,
-    "change_pts": -1396.36,
-    "change_pct": -3.61,
-    "trading_amount_yi": 7329.87265306,
-    "transaction_count": 4641224,
-    "avg20_amount_yi": 7817.9395514735,
-    "avg20_txn": 4073761.3
+    "close": 38040.02,
+    "change_pts": 768.89,
+    "change_pct": 2.06,
+    "trading_amount_yi": 5882.94518817,
+    "transaction_count": 2868682,
+    "avg20_amount_yi": 7689.4184945444995,
+    "avg20_txn": 4031331.85
   },
   "breadth": {
     "twse": {
-      "up": 244,
-      "down": 1054,
-      "flat": 78,
-      "limit_up": 13,
-      "limit_down": 26,
-      "total": 1376,
-      "up_pct": 17.7,
-      "down_pct": 76.6,
-      "flat_pct": 5.7,
-      "limit_up_pct": 0.9,
-      "limit_down_pct": 1.9
+      "up": 876,
+      "down": 362,
+      "flat": 142,
+      "limit_up": 20,
+      "limit_down": 1,
+      "total": 1380,
+      "up_pct": 63.5,
+      "down_pct": 26.2,
+      "flat_pct": 10.3,
+      "limit_up_pct": 1.4,
+      "limit_down_pct": 0.1
     },
     "tpex": {
-      "up": 219,
-      "down": 592,
-      "flat": 50,
-      "limit_up": 24,
-      "limit_down": 29,
+      "up": 477,
+      "down": 305,
+      "flat": 89,
+      "limit_up": 27,
+      "limit_down": 5,
       "total": 903,
-      "up_pct": 24.3,
-      "down_pct": 65.6,
-      "flat_pct": 5.5,
-      "limit_up_pct": 2.7,
-      "limit_down_pct": 3.2
+      "up_pct": 52.8,
+      "down_pct": 33.8,
+      "flat_pct": 9.9,
+      "limit_up_pct": 3.0,
+      "limit_down_pct": 0.6
     }
   },
   "top_gainers": [
     {
-      "code": "3447",
-      "name": "展達",
-      "close": 23.1,
+      "code": "4195",
+      "name": "基米-創",
+      "close": 12.65,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "6550",
-      "name": "北極星藥業-KY",
-      "close": 20.9,
+      "code": "6108",
+      "name": "競國",
+      "close": 48.95,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "8477",
-      "name": "創業家",
-      "close": 16.5,
-      "change_pct": 10.0,
+      "code": "1784",
+      "name": "訊聯",
+      "close": 54.5,
+      "change_pct": 9.989909182643796,
+      "market": "上櫃"
+    },
+    {
+      "code": "6785",
+      "name": "昱展新藥",
+      "close": 83.7,
+      "change_pct": 9.986859395532193,
       "market": "上櫃"
     },
     {
       "code": "6865",
       "name": "偉康科技",
-      "close": 66.1,
-      "change_pct": 9.983361064891847,
-      "market": "上櫃"
-    },
-    {
-      "code": "6588",
-      "name": "東典光電",
-      "close": 90.4,
-      "change_pct": 9.97566909975669,
+      "close": 72.7,
+      "change_pct": 9.98487140695915,
       "market": "上櫃"
     }
   ],
   "top_losers": [
     {
-      "code": "3026",
-      "name": "禾伸堂",
-      "close": 301.5,
-      "change_pct": -10.0,
-      "market": "上市"
+      "code": "7801",
+      "name": "華芸科技",
+      "close": 76.0,
+      "change_pct": -13.734392735527809,
+      "market": "上櫃"
     },
     {
-      "code": "3443",
-      "name": "創意",
-      "close": 6030.0,
+      "code": "6697",
+      "name": "東捷資訊",
+      "close": 71.1,
       "change_pct": -10.0,
-      "market": "上市"
+      "market": "上櫃"
     },
     {
-      "code": "3605",
-      "name": "宏致",
-      "close": 99.9,
+      "code": "7767",
+      "name": "仁大資訊",
+      "close": 86.4,
       "change_pct": -10.0,
-      "market": "上市"
+      "market": "上櫃"
     },
     {
-      "code": "4583",
-      "name": "台灣精銳",
-      "close": 391.5,
-      "change_pct": -10.0,
-      "market": "上市"
+      "code": "6910",
+      "name": "德鴻",
+      "close": 28.1,
+      "change_pct": -9.935897435897436,
+      "market": "上櫃"
     },
     {
-      "code": "5274",
-      "name": "信驊",
-      "close": 10620.0,
-      "change_pct": -10.0,
+      "code": "6263",
+      "name": "普萊德",
+      "close": 208.5,
+      "change_pct": -9.935205183585314,
       "market": "上櫃"
     }
   ]
