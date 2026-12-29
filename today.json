@@ -1,116 +1,116 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28 19:03:39",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 19:04:48",
   "complete": true,
   "taiex": {
-    "close": 37870.34,
-    "change_pts": -169.68,
-    "change_pct": -0.45,
-    "trading_amount_yi": 5467.16153171,
-    "transaction_count": 3167069,
-    "avg20_amount_yi": 7615.446175864499,
-    "avg20_txn": 4023789.1
+    "close": 38774.44,
+    "change_pts": 904.1,
+    "change_pct": 2.39,
+    "trading_amount_yi": 5451.97991871,
+    "transaction_count": 2999619,
+    "avg20_amount_yi": 7365.828910683001,
+    "avg20_txn": 3983309.75
   },
   "breadth": {
     "twse": {
-      "up": 323,
-      "down": 927,
-      "flat": 124,
-      "limit_up": 16,
-      "limit_down": 7,
-      "total": 1374,
-      "up_pct": 23.5,
-      "down_pct": 67.5,
-      "flat_pct": 9.0,
-      "limit_up_pct": 1.2,
-      "limit_down_pct": 0.5
+      "up": 1052,
+      "down": 221,
+      "flat": 110,
+      "limit_up": 40,
+      "limit_down": 0,
+      "total": 1383,
+      "up_pct": 76.1,
+      "down_pct": 16.0,
+      "flat_pct": 8.0,
+      "limit_up_pct": 2.9,
+      "limit_down_pct": 0.0
     },
     "tpex": {
-      "up": 275,
-      "down": 523,
-      "flat": 76,
-      "limit_up": 21,
-      "limit_down": 20,
-      "total": 903,
-      "up_pct": 30.5,
-      "down_pct": 57.9,
-      "flat_pct": 8.4,
-      "limit_up_pct": 2.3,
-      "limit_down_pct": 2.2
+      "up": 624,
+      "down": 184,
+      "flat": 69,
+      "limit_up": 46,
+      "limit_down": 1,
+      "total": 906,
+      "up_pct": 68.9,
+      "down_pct": 20.3,
+      "flat_pct": 7.6,
+      "limit_up_pct": 5.1,
+      "limit_down_pct": 0.1
     }
   },
   "top_gainers": [
     {
-      "code": "2033",
-      "name": "佳大",
-      "close": 78.1,
+      "code": "7881",
+      "name": "科明",
+      "close": 50.9,
+      "change_pct": 12.73532668881506,
+      "market": "上櫃"
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "close": 671.0,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "4739",
-      "name": "康普",
-      "close": 68.2,
+      "code": "7822",
+      "name": "倍利科",
+      "close": 467.5,
       "change_pct": 10.0,
       "market": "上市"
     },
     {
-      "code": "3680",
-      "name": "家登",
-      "close": 418.0,
+      "code": "3324",
+      "name": "雙鴻",
+      "close": 880.0,
       "change_pct": 10.0,
       "market": "上櫃"
     },
     {
-      "code": "4174",
-      "name": "浩鼎",
-      "close": 176.0,
-      "change_pct": 10.0,
-      "market": "上櫃"
-    },
-    {
-      "code": "8937",
-      "name": "合騏*",
-      "close": 30.8,
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "close": 748.0,
       "change_pct": 10.0,
       "market": "上櫃"
     }
   ],
   "top_losers": [
     {
-      "code": "1591",
-      "name": "駿吉-KY",
-      "close": 42.3,
-      "change_pct": -10.0,
+      "code": "4147",
+      "name": "中裕",
+      "close": 60.7,
+      "change_pct": -9.940652818991097,
       "market": "上櫃"
     },
     {
-      "code": "6898",
-      "name": "程曦資訊",
-      "close": 72.0,
-      "change_pct": -10.0,
+      "code": "6423",
+      "name": "億而得",
+      "close": 94.5,
+      "change_pct": -9.134615384615383,
       "market": "上櫃"
     },
     {
-      "code": "7547",
-      "name": "碩網",
-      "close": 65.7,
-      "change_pct": -10.0,
+      "code": "8291",
+      "name": "尚茂",
+      "close": 36.05,
+      "change_pct": -9.079445145018916,
       "market": "上櫃"
     },
     {
-      "code": "7714",
-      "name": "創泓科技",
-      "close": 220.5,
-      "change_pct": -10.0,
+      "code": "6662",
+      "name": "樂斯科",
+      "close": 27.5,
+      "change_pct": -7.407407407407408,
       "market": "上櫃"
     },
     {
-      "code": "7801",
-      "name": "華芸科技",
-      "close": 68.4,
-      "change_pct": -10.0,
-      "market": "上櫃"
+      "code": "7835",
+      "name": "永悅健康-創",
+      "close": 8.99,
+      "change_pct": -7.31958762886598,
+      "market": "上市"
     }
   ]
 }
